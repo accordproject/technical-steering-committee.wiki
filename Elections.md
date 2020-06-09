@@ -1,0 +1,40 @@
+<div align="center">
+	<a href="https://www.accordproject.org/">
+		<img src="https://github.com/accordproject/web-components/blob/master/assets/APLogo.png" alt="Accord Project Logo" width="600" />
+	</a>
+</div>
+
+---
+# Election Process
+
+The **TSC** is electing 6 members. All **TSC** terms will be 2 years.
+
+Elections for the **TSC** are held according to [Bloc voting](http://en.wikipedia.org/wiki/Plurality-at-large_voting), or plurality-at-large, where each eligible voter votes for as many candidates as they feel are qualified to hold a **TSC** seat. The 6 candidates supported by the greatest number of voters will be elected to the open seats. 
+
+Should a tie occur, a run-off will be held between the tied candidates.
+
+Voting for all elections is done online using [Helios Voting](https://vote.heliosvoting.org/) to ensure voter anonymity and ballot integrity. 
+
+## Terms of Offices
+No **TSC** member who has served for six consecutive years is eligible for re-election until a year has elapsed.
+
+## Filling Vacant Seats
+Should a **TSC** seat become vacant, the vacancies will be filled at the next indicative election, by electing a person for a full new term, not by serving out the vacant term.
+
+## Eligible voters
+Anyone who has had a pull-request merged to an **AP** GitHub repository is eligible to vote.  Eligible voters will receive email notifications with instructions on how to access the online voting systems, instructions on how to complete their vote, and a list of the candidates with further information about them and their interests/qualifications.
+
+## Candidates
+A candidate should be a senior engineer in the scope of **AP**, have the available bandwidth to be invested in the **TSC**, and be able to operate neutrally in discussions regardless of company or project affiliation. Candidates must be eligible to vote.
+
+A one-page candidate statement should include the candidate’s qualifying experience and contact information. Candidates should submit their statements by opening a pull-request on the **TSC** repository.
+
+## Election Schedule 2020
+- **June 29, 2020**: Announcement of election
+- **July 6, 2020** (00:00 UTC): Nominations open
+- **August 3, 2020** (00:00 UTC): Nominations close
+- **August 10, 2020** (00:00 UTC): Elections open
+- **August 24, 2020** (00:00 UTC): Elections close
+- **August 26, 2020** (00:00 UTC) : Run-off elections open (if needed)
+- **August 28, 2020** (00:00 UTC): Run-off elections close
+- **August 31, 2020**: New **TSC** seated (results are announced)
