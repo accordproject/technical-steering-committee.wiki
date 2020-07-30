@@ -32,9 +32,9 @@ A one-page candidate statement should include the candidate’s qualifying exper
 ## Election Schedule 2020
 - **June 29, 2020**: Announcement of election
 - **July 6, 2020** (00:00 UTC): Nominations open
-- **August 3, 2020** (00:00 UTC): Nominations close
-- **August 10, 2020** (00:00 UTC): Elections open
-- **August 24, 2020** (00:00 UTC): Elections close
-- **August 26, 2020** (00:00 UTC) : Run-off elections open (if needed)
-- **August 28, 2020** (00:00 UTC): Run-off elections close
-- **August 31, 2020**: New **TSC** seated (results are announced)
+- **August 17, 2020** (00:00 UTC): Nominations close
+- **August 24, 2020** (00:00 UTC): Elections open
+- **September 7, 2020** (00:00 UTC): Elections close
+- **September 9, 2020** (00:00 UTC): Run-off elections open (if needed)
+- **September 11, 2020** (00:00 UTC): Run-off elections close
+- **September 14, 2020**: New **TSC** seated (results are announced)
