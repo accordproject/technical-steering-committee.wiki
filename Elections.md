@@ -25,7 +25,7 @@ Should a **TSC** seat become vacant, the vacancies will be filled at the next in
 Anyone who has had a pull-request merged to an **AP** GitHub repository is eligible to vote.  Eligible voters will receive email notifications with instructions on how to access the online voting systems, instructions on how to complete their vote, and a list of the candidates with further information about them and their interests/qualifications.
 
 ## Candidates
-A candidate should be a senior engineer in the scope of **AP**, have the available bandwidth to be invested in the **TSC**, and be able to operate neutrally in discussions regardless of company or project affiliation. Candidates must be eligible to vote.
+A candidate should be a senior engineer in the scope of **AP**, have the available bandwidth to be invested in the **TSC**, and be able to operate neutrally in discussions regardless of company or project affiliation. Candidates must be eligible to vote, though can be nominated by an eligible voter without having merged a pull-request.
 
 A one-page candidate statement should include the candidate’s qualifying experience and contact information. Candidates should submit their statements by [opening an issue](https://github.com/accordproject/technical-steering-committee/issues/new?assignees=&labels=Election&template=nomination.md&title=%5BNOMINATION%5D%3A+Year+and+Name) on the **TSC** repository.
 
