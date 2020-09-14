@@ -37,4 +37,4 @@ A one-page candidate statement should include the candidate’s qualifying exper
 - **September 7, 2020** (00:00 UTC): Elections close
 - **September 9, 2020** (00:00 UTC): Run-off elections open (if needed)
 - **September 11, 2020** (00:00 UTC): Run-off elections close
-- **September 14, 2020**: New **TSC** seated (results are announced)
+- **September 15, 2020**: New **TSC** seated (results are announced)
