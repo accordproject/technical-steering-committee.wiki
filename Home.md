@@ -17,4 +17,9 @@ The **TSC** responsibilities and operations are defined in the [Technical Charte
 
 ### Current TSC Members (2020-2021):
 
-Subject to first election...
+* Dr. Antonis Papatsaras - [info](https://github.com/accordproject/technical-steering-committee/issues/11)
+* Jerome Simeon - [info](https://github.com/accordproject/technical-steering-committee/issues/8)
+* Jolene Langlinais - [info](https://github.com/accordproject/technical-steering-committee/issues/7)
+* Martin Halford (Chair) - [info](https://github.com/accordproject/technical-steering-committee/issues/3)
+* Niall Roche - [info](https://github.com/accordproject/technical-steering-committee/issues/10)
+* Thomas M. Brooke -[info](https://github.com/accordproject/technical-steering-committee/issues/9)
