@@ -70,13 +70,13 @@ See timeline above.
 - You must be an open source beginner.
 - You have not been accepted as a Accord Project APSoC or GSoC Student more than once before. (Only GSoC Students from 2020 or 2021 are eligible to apply a second time in 2022.)
 
-### Can someone already participating in open source be a GSoC Contributor?
+### Can someone already participating in open source be a APSoC Contributor?
 
 The goal of APSoC is to bring new contributors into the Accord Project. APSoC can also help beginner contributors learn the ins and outs of open source while being mentored by experienced community members.
 
 APSoC is for new and beginner contributors to open source, it is not for experienced contributors to open source.
 
-As an exception, GSoC Contributors who have been accepted once (either in 2020 or 2021) may apply to participate in 2022. 
+As an exception, Google Summer of Code Contributors who have been accepted once (either in 2020 or 2021) may apply to participate in 2022. 
 
 ### Can a group submit a proposal together to work on a single project?
 
@@ -110,7 +110,7 @@ For a Small 6 week project, the stipend amount paid will be USD $1,500.
 
 APSoC will use [Payoneer](https://www.payoneer.com) to facilitate payments.  You will need to create a valid Payoneer account. More details on this later.
 
-### I turn 18 after the GSoC Contributor registration period ends, can I still participate?
+### I turn 18 after the APSoC Contributor registration period ends, can I still participate?
 
 No, you must be 18 when you register for APSoC. If you turn 18 even a few days later you are not eligible to participate in this year's program, please check back for a future program.
 
@@ -118,13 +118,13 @@ No, you must be 18 when you register for APSoC. If you turn 18 even a few days l
 
 Yes, so long as the APSoC Contributor passes their evaluation(s). Whether or not the Accord Project uses the produced code does not impact the APSoC Contributor stipend.
 
-### How much time does GSoC participation take?
+### How much time does APSoC participation take?
 
 Small size (6 week) projects should take about 175 hours to complete while standard (12 week) projects should take about 350 hours to complete. Depending on your skills and the difficulty of your project it may take you more or less time to meet the goals of your project. If it becomes that your project was underscoped or overscoped you and your mentor will work together to adjust accordingly.
 
 ### I am a student in the United States on an F1 visa. How do I get authorization to participate?
 
-Please talk to your school's international student affairs office for more details. The Accord Project can not provide you with any kind of CPT or OPT authorization. It is your responsibility to determine if your visa allows you to participate in a program like GSoC, please check before applying. You should also be sure that you can accept the stipend so you are not surprised later if you can not (often due to visa concerns).
+Please talk to your school's international student affairs office for more details. The Accord Project can not provide you with any kind of CPT or OPT authorization. It is your responsibility to determine if your visa allows you to participate in a program like APSoC, please check before applying. You should also be sure that you can accept the stipend so you are not surprised later if you can not (often due to visa concerns).
 
 All accepted participants will receive an email confirmation of acceptance. We do not offer customized letters.
 
@@ -136,7 +136,7 @@ Yes, we hope you do!
 
 Yes.
 
-### Can I earn course credit for participating in GSoC?
+### Can I earn course credit for participating in APSoC?
 
 Possibly, that depends on your school's requirements. The Accord Project can not provide you with any additional paperwork or sign paperwork for you.
 
