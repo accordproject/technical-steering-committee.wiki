@@ -59,7 +59,7 @@ Accord Project Summer of Code occurs entirely online; there is no requirement to
 
 ## APSoC Contributors
 
-### When can APSoC Contributors apply for GSoC?
+### When can APSoC Contributors apply for APSoC?
 
 See timeline above.
 
