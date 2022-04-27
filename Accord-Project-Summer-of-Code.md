@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## General
 
 ### What is the goal of the Accord Project Summer of Code
