@@ -4,6 +4,10 @@
 
 The Accord Project Summer of Code (APSoC) is a program designed to bring new, excited contributors into the Accord Project open source community, with the hope that they will continue to contribute to the Accord Project open source communities long after their APSoC program ends.
 
+Please take some time to read the following supporting documents:
+- [APSoC Rules]()
+- [APSoC Contributor Agreement]()
+
 ### When does the Accord Project Summer of Code happen?
 
 #### March 2022 
