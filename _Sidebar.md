@@ -4,6 +4,6 @@
 
 ### [Meeting Notes](https://github.com/accordproject/technical-steering-committee/tree/master/Meeting%20Notes)
 
-### AP Summer of Code
+### [AP Summer of Code](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code)
 
-- [AP Summer of Code](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code)
+- [Overview](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code)
