@@ -7,3 +7,5 @@
 ### [AP Summer of Code](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code)
 
 - [Overview](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code)
+
+- [Program Rules](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code-2022-%7C-Program-Rules)
