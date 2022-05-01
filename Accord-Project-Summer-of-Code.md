@@ -6,7 +6,7 @@ The Accord Project Summer of Code (APSoC) is a program designed to bring new, ex
 
 Please take some time to read the following supporting documents:
 - [APSoC Program Rules](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code-2022-%7C-Program-Rules)
-- [APSoC Contributor Agreement]()
+- [APSoC Contributor Agreement](https://github.com/accordproject/technical-steering-committee/wiki/Accord-Project-Summer-of-Code---Contributor-Agreement)
 
 ### When does the Accord Project Summer of Code happen?
 
