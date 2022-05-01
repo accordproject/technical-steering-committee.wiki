@@ -1,5 +1,3 @@
-### ACCORD PROJECT SUMMER OF CODE 2022 CONTRIBUTOR AGREEMENT
-
 By registering and clicking “Accept”, you agree to be bound by the terms of this Contributor Agreement (“Agreement”) and it forms a binding legal agreement between Accord Project, a non profit organization that is part of the Linux Foundation project (Accord Project), and you with respect to Accord Project Summer of Code 2022 (the “Program”).
 
 If you agree to these terms and conditions, please click the “Accept” button and you may participate in the Program.
