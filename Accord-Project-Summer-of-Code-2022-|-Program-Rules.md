@@ -1,5 +1,3 @@
-
-# ACCORD PROJECT SUMMER OF CODE 2022 PROGRAM RULES
 Accord Project Summer of Code 2022 (the “Program”) is sponsored by the Accord Project (“Accord Project”).
 
 ### Definitions.  
