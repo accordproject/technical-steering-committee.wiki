@@ -1,5 +1,7 @@
 ## General
 
+**[ >>> CLICK HERE TO APPLY <<<](https://forms.gle/XR4omKApG9JV4sCP7)**
+
 ### What is the goal of the Accord Project Summer of Code
 
 The Accord Project Summer of Code (APSoC) is a program designed to bring new, excited contributors into the Accord Project open source community, with the hope that they will continue to contribute to the Accord Project open source communities long after their APSoC program ends.
@@ -90,11 +92,11 @@ Yes, each APSoC Contributor may submit up to three proposals. However, no more t
 
 ### How do I submit proposals?
 
-Details will be provided shortly.
+**[ >>> CLICK HERE TO APPLY <<<](https://forms.gle/XR4omKApG9JV4sCP7)**
 
 ### What does a good proposal look like?
 
-Details to be provided shortly.
+See this link for details: [https://google.github.io/gsocguides/student/writing-a-proposal](https://google.github.io/gsocguides/student/writing-a-proposal)
 
 ### Do I get paid for participating in APSoC?
 
