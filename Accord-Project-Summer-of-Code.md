@@ -15,34 +15,34 @@ Please take some time to read the following supporting documents:
 #### March 2022 
 - Summer of Code Ideas list open for contributions from potential mentors and contributors alike. [APSoC Ideas Document](https://docs.google.com/document/d/1Ocx1-mkRadAoeikGkeOOdsMPCqmbmOnIrF1IJRX-8mc/edit?usp=sharing)
 
-#### May 1, 2022 18:00 UTC
+#### May 15, 2022 18:00 UTC
 - APSoC contributor application period begins.
 
-#### June 1, 2022 18:00 UTC
+#### June 15, 2022 18:00 UTC
 - APSoC contributor application deadline.
 
-#### June 13, 2022 18:00 UTC
+#### June 27, 2022 18:00 UTC
 - Accepted APSoC contributor projects announced
 
-#### June 13 - June 29, 2022
+#### June 27 - June 29, 2022
 - Bonding period -  APSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects
 
-#### June 30, 2022 
+#### June 14, 2022 
 - Coding officially begins
 
-#### August 10, 2022
+#### August 24, 2022
 - First Evaluation - Contributors present work-in-progress demo to Technology Working Group.
 
 #### September 29, 2022
 - Final Evaluation - Contributors present final demo to Technology Working Group.
 
-#### September 30 - October 7, 2002
+#### October 14 - October 21, 2002
 - Contributors and Mentors finalise code submits and documentation.
 
-#### October 14, 2022
+#### October 21, 2022
 - Mentors submit final contributor evaluations.
 
-#### October 19, 2002
+#### November 02, 2002
 - Final results announced at Technology WG meeting.
 
 ### What happens in the Accord Project Summer of Code?
