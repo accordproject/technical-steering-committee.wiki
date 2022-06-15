@@ -24,7 +24,7 @@ Please take some time to read the following supporting documents:
 #### June 27, 2022 18:00 UTC
 - Accepted APSoC contributor projects announced
 
-#### June 27 - June 29, 2022
+#### June 27 - July 13, 2022
 - Bonding period -  APSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects
 
 #### July 14, 2022 
