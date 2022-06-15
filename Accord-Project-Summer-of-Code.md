@@ -27,7 +27,7 @@ Please take some time to read the following supporting documents:
 #### June 27 - June 29, 2022
 - Bonding period -  APSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects
 
-#### June 14, 2022 
+#### July 14, 2022 
 - Coding officially begins
 
 #### August 24, 2022
