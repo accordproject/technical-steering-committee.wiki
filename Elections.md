@@ -39,8 +39,8 @@ A one-page candidate statement should include the candidate’s qualifying exper
 - **September 11, 2020** (00:00 UTC): Run-off elections close
 - **September 15, 2020**: New **TSC** seated (results are announced)
 
-## Election Schedule 2022 (Proposed)
-- **June 27, 2022**: Announcement of election
+## Election Schedule 2022
+- **July 1, 2022**: Announcement of election
 - **July 4, 2022** (00:00 UTC): Nominations open
 - **August 15, 2022** (00:00 UTC): Nominations close
 - **August 22, 2022** (00:00 UTC): Elections open
