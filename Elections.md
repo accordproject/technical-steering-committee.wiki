@@ -43,7 +43,7 @@ A one-page candidate statement should include the candidate’s qualifying exper
 - **July 1, 2022**: Announcement of election
 - **July 4, 2022** (00:00 UTC): Nominations open
 - **August 15, 2022** (00:00 UTC): Nominations close
-- ** September 5, 2022** (00:00 UTC): Elections open
+- **September 5, 2022** (00:00 UTC): Elections open
 - **September 12, 2022** (00:00 UTC): Elections close
 - **September 12, 2022** (00:00 UTC): Run-off elections open (if needed)
 - **September 14, 2022** (00:00 UTC): Run-off elections close
