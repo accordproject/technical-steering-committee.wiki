@@ -31,6 +31,10 @@ A candidate should be a senior engineer in the scope of **AP**, have the availab
 
 A one-page candidate statement should include the candidate’s qualifying experience and contact information. Candidates should submit their statements using the [nomination form](https://github.com/accordproject/technical-steering-committee/issues/new?assignees=&labels=Election&template=nomination.md&title=%5BNOMINATION%5D%3A+Year+and+Name) in the **TSC** repository.
 
+## How to use Helios Voting
+
+<div style="padding:56.41% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/750020939?h=4e2a9a94ae&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;" title="ap-voting-with-helios"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+
 ## Election Schedule 2020
 - **June 29, 2020**: Announcement of election
 - **July 6, 2020** (00:00 UTC): Nominations open
