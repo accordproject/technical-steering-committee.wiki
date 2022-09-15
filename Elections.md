@@ -24,6 +24,8 @@ Should a **TSC** seat become vacant, the vacancies will be filled at the next in
 ## Eligible voters
 Anyone who has had a pull-request merged to an **AP** GitHub repository is eligible to vote.  Eligible voters will receive email notifications with instructions on how to access the online voting systems, instructions on how to complete their vote, and a list of the candidates with further information about them and their interests/qualifications.
 
+The GitHub IDs of eligible voters used for an election is updated shortly before the election and is [available to view online](https://github.com/accordproject/technical-steering-committee/blob/master/Tools/contributors/contributors.csv).
+
 ## Candidates
 A candidate should be a senior engineer in the scope of **AP**, have the available bandwidth to be invested in the **TSC**, and be able to operate neutrally in discussions regardless of company or project affiliation. Candidates must be eligible to vote, though can be nominated by an eligible voter without having merged a pull-request.
 
