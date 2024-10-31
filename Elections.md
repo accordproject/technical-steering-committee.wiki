@@ -35,15 +35,15 @@ A one-page candidate statement should include the candidate’s qualifying exper
 
 For help in logging into Helios using your GitHub ID and casting a ballot, please [refer to this video](https://vimeo.com/750020939).
 
-## Election Schedule 2020
-- **June 29, 2020**: Announcement of election
-- **July 6, 2020** (00:00 UTC): Nominations open
-- **August 17, 2020** (00:00 UTC): Nominations close
-- **August 24, 2020** (00:00 UTC): Elections open
-- **September 7, 2020** (00:00 UTC): Elections close
-- **September 9, 2020** (00:00 UTC): Run-off elections open (if needed)
-- **September 11, 2020** (00:00 UTC): Run-off elections close
-- **September 15, 2020**: New **TSC** seated (results are announced)
+## Election Schedule 2024
+- **November 1, 2024**: Announcement of election
+- **November 4, 2024** (00:00 UTC): Nominations open
+- **December 15, 2024** (00:00 UTC): Nominations close
+- **January 5, 2025** (00:00 UTC): Elections open
+- **January 12, 2025** (00:00 UTC): Elections close
+- **January 18, 2025** (23:59 UTC): Run-off elections open (if needed)
+- **January 25, 2025** (23:59 UTC): Run-off elections close
+- **January 28, 2025**: New **TSC** seated (results are announced)
 
 ## Election Schedule 2022
 - **July 1, 2022**: Announcement of election
@@ -54,3 +54,13 @@ For help in logging into Helios using your GitHub ID and casting a ballot, pleas
 - **September 18, 2022** (23:59 UTC): Run-off elections open (if needed)
 - **September 25, 2022** (23:59 UTC): Run-off elections close
 - **September 28, 2022**: New **TSC** seated (results are announced)
+
+## Election Schedule 2020
+- **June 29, 2020**: Announcement of election
+- **July 6, 2020** (00:00 UTC): Nominations open
+- **August 17, 2020** (00:00 UTC): Nominations close
+- **August 24, 2020** (00:00 UTC): Elections open
+- **September 7, 2020** (00:00 UTC): Elections close
+- **September 9, 2020** (00:00 UTC): Run-off elections open (if needed)
+- **September 11, 2020** (00:00 UTC): Run-off elections close
+- **September 15, 2020**: New **TSC** seated (results are announced)
