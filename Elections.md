@@ -40,10 +40,12 @@ For help in logging into Helios using your GitHub ID and casting a ballot, pleas
 - **November 4, 2024** (00:00 UTC): Nominations open
 - **December 15, 2024** (00:00 UTC): Nominations close
 - **January 5, 2025** (00:00 UTC): Elections open
-- **January 12, 2025** (00:00 UTC): Elections close
-- **January 18, 2025** (23:59 UTC): Run-off elections open (if needed)
-- **January 25, 2025** (23:59 UTC): Run-off elections close
+- **January 25, 2025** (00:00 UTC): Elections close
 - **January 28, 2025**: New **TSC** seated (results are announced)
+
+A run-off election will be called after 25th if the results are tied.
+@dan-selman is the Election Officer
+@tom-brooke is the Deputy Election Officer
 
 ## Election Schedule 2022
 - **July 1, 2022**: Announcement of election
