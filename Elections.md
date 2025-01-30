@@ -9,7 +9,7 @@
 
 The **TSC** is electing 7 members. All **TSC** terms will be 2 years.
 
-Elections for the **TSC** are held according to [Bloc voting](http://en.wikipedia.org/wiki/Plurality-at-large_voting), or plurality-at-large, where each eligible voter votes for as many candidates as they feel are qualified to hold a **TSC** seat. The 6 candidates supported by the greatest number of voters will be elected to the open seats. 
+Elections for the **TSC** are held according to [Bloc voting](http://en.wikipedia.org/wiki/Plurality-at-large_voting), or plurality-at-large, where each eligible voter votes for as many candidates as they feel are qualified to hold a **TSC** seat. The 7 candidates supported by the greatest number of voters will be elected to the open seats. 
 
 Should a tie occur, a run-off will be held between the tied candidates.
 
