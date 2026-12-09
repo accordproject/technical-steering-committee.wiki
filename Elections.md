@@ -35,6 +35,17 @@ A one-page candidate statement should include the candidate’s qualifying exper
 
 For help in logging into Helios using your GitHub ID and casting a ballot, please [refer to this video](https://vimeo.com/750020939).
 
+## Election Schedule 2026
+- **December 9, 2026**: Announcement of election, nominations open
+- **January 18, 2027** (00:00 UTC): Nominations close
+- **January 25, 2027** (00:00 UTC): Elections open (if needed)
+- **February 15, 2027** (00:00 UTC): Elections close
+- **February 25, 2027**: First meeting of the new **TSC** (results are announced and the Chair is elected)
+ 
+A run-off election will be called after February 15 if the results are tied.
+[@dselman](https://github.com/dselman) is the Election Officer
+[@jonathan-casey](https://github.com/jonathan-casey) is the Deputy Election Officer
+
 ## Election Schedule 2024
 - **November 1, 2024**: Announcement of election
 - **November 4, 2024** (00:00 UTC): Nominations open
